@@ -1,0 +1,21 @@
+table_name,column_name,data_type,business_description
+sales,sale_id,bigint,Unique identifier for each sale transaction
+sales,customer_id,bigint,Foreign key to customer table
+sales,product_id,bigint,Foreign key to product table
+sales,sale_date,date,Date when the sale occurred
+sales,quantity,int,Number of units sold
+sales,unit_price,decimal,Price per unit at time of sale
+sales,total_amount,decimal,Total sale amount (quantity * unit_price)
+sales,region,string,Geographic region where sale occurred
+customers,customer_id,bigint,Unique identifier for each customer
+customers,customer_name,string,Full name of the customer
+customers,email,string,Customer email address
+customers,phone,string,Customer phone number
+customers,registration_date,date,Date when customer registered
+customers,customer_segment,string,Customer segment (Premium/Standard/Basic)
+products,product_id,bigint,Unique identifier for each product
+products,product_name,string,Name of the product
+products,category,string,Product category
+products,subcategory,string,Product subcategory
+products,unit_cost,decimal,Cost to produce/acquire one unit
+products,list_price,decimal,Standard retail price
